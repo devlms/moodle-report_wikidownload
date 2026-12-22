@@ -18,6 +18,8 @@ namespace report_wikidownload;
 
 use report_wikidownload\local\archive;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\report_wikidownload\local\archive::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\report_wikidownload\event\wiki_downloaded::class)]
 /**
  * Tests for the wiki archive.
  *
